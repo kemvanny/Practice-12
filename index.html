@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design Coll</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="assets/libs/bootstrap/css/bootstrap.css" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <main>
+        <section>
+            <div class="container mt-5">
+                <div class="row">
+                    <div class="col-9 m-auto">
+                        <!-- ========= EDUCATION SECTION ========= -->
+                        <div class="card bg-white py-4 border-0 p-4 mb-4">
+                            <div class="card-body d-flex justify-content-between align-items-center cursor-pointer"
+                                data-bs-toggle="collapse" data-bs-target="#educationCollapse" aria-expanded="false"
+                                aria-controls="educationCollapse" id="toggleEducation">
+                                <h3 class="card-title m-0">Education</h3>
+                                <i class="fa-solid fa-chevron-down rotate-icon" id="chevronEducation"></i>
+                            </div>
+
+                            <div class="collapse mt-4" id="educationCollapse">
+                                <div class="timeline">
+                                    <div class="timeline-item">
+                                        <div class="timeline-icon bg-light">
+                                            <i class="fas fa-graduation-cap text-dark"></i>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">The University of Manchester - Manchester</h6>
+                                        <p class="mb-1">Master's degree in computer software engineering</p>
+                                        <p class="text-muted">October 2024 to December 2026</p>
+                                    </div>
+
+                                    <div class="timeline-item">
+                                        <div class="timeline-icon bg-light">
+                                            <i class="fas fa-graduation-cap text-dark"></i>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">The University of Manchester - Manchester</h6>
+                                        <p class="mb-1">Master's degree in computer software engineering</p>
+                                        <p class="text-muted">October 2024 to December 2026</p>
+                                    </div>
+
+                                    <div class="timeline-item">
+                                        <div class="timeline-icon bg-light">
+                                            <i class="fas fa-graduation-cap text-dark"></i>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">The University of Manchester - Manchester</h6>
+                                        <p class="mb-1">Master's degree in computer software engineering</p>
+                                        <p class="text-muted">October 2024 to December 2026</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ========= EXPERIENCE SECTION ========= -->
+                        <div class="card bg-white py-4 border-0 p-4 mb-4">
+                            <div class="card-body d-flex justify-content-between align-items-center cursor-pointer"
+                                data-bs-toggle="collapse" data-bs-target="#experienceCollapse" aria-expanded="false"
+                                aria-controls="experienceCollapse" id="toggleExperience">
+                                <h3 class="card-title m-0">Experience</h3>
+                                <i class="fa-solid fa-chevron-down rotate-icon" id="chevronExperience"></i>
+                            </div>
+
+                            <div class="collapse mt-4" id="experienceCollapse">
+                                <div class="timeline">
+                                    <div class="timeline-item">
+                                        <div class="timeline-icon bg-light">
+                                            <i class="fas fa-briefcase text-dark"></i>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">Senior Software Engineer</h6>
+                                        <p class="mb-0 company-text">Google - American</p>
+                                        <p class="text-muted">November 2020 to December 2026</p>
+                                        <p class="mb-0">
+                                            Work in Google is one of the beautiful experiences I can do in my entire
+                                            life.
+                                            There are a lot of interesting things to learn and managers respect your
+                                            time and your personality...
+                                        </p>
+                                    </div>
+
+                                    <div class="timeline-item">
+                                        <div class="timeline-icon bg-light">
+                                            <i class="fas fa-briefcase text-dark"></i>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">Senior Software Engineer</h6>
+                                        <p class="mb-0 company-text">Google - American</p>
+                                        <p class="text-muted">November 2020 to December 2026</p>
+                                        <p class="mb-0">
+                                            Work in Google is one of the beautiful experiences I can do in my entire
+                                            life.
+                                            There are a lot of interesting things to learn and managers respect your
+                                            time and your personality...
+                                        </p>
+                                    </div>
+
+                                    <div class="timeline-item">
+                                        <div class="timeline-icon bg-light">
+                                            <i class="fas fa-briefcase text-dark"></i>
+                                        </div>
+                                        <h6 class="fw-bold mb-1">Senior Software Engineer</h6>
+                                        <p class="mb-0 company-text">Google - American</p>
+                                        <p class="text-muted">November 2020 to December 2026</p>
+                                        <p class="mb-0">
+                                            Work in Google is one of the beautiful experiences I can do in my entire
+                                            life.
+                                            There are a lot of interesting things to learn and managers respect your
+                                            time and your personality...
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const collapseConfigs = [
+            { toggleId: "toggleEducation", iconId: "chevronEducation", collapseId: "educationCollapse" },
+            { toggleId: "toggleExperience", iconId: "chevronExperience", collapseId: "experienceCollapse" }
+        ];
+
+        collapseConfigs.forEach(cfg => {
+            const icon = document.getElementById(cfg.iconId);
+            const collapse = document.getElementById(cfg.collapseId);
+
+            collapse.addEventListener("show.bs.collapse", () => icon.classList.add("rotate"));
+            collapse.addEventListener("hide.bs.collapse", () => icon.classList.remove("rotate"));
+        });
+    </script>
+</body>
+
+</html>
